@@ -24,6 +24,7 @@ En el día de la fecha nos reunimos los tres miembros y hablamos sobre los 5 úl
 
 ## Daily meeting 26 de Mayo
 Nos reunimos y probamos todo lo desarrollado hasta el momento.
+
 **Santiago Tettamanti:** "Terminé de implementar el Iniciar Sesión y falta insertar la compra en el 'Comprar Créditos'.Tuve problemas con el UPDATE en php en la historia de créditos. El miércoles todo terminado".
 
 **Julián Pasquale:** "Terminé el registrarse y del publicar favor sólo falta redireccionar al detalle e imprimir  bien las cosas. El cerrar sesión esta terminado. No tuve problemas, para el miércoles todo terminado".
