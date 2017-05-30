@@ -21,3 +21,19 @@ En el día de la fecha nos reunimos los tres miembros y hablamos sobre los 5 úl
 **-Julian Pasquale:** "Me encontré con una complicación en la historia 'Registrarse', no pude hacer que funcione la query que inserta al usuario en la base de datos (pienso que el problema reside en la tabla de la misma), lo hablé con los chicos y probamos todos y no logramos que funcione; al igual que hoy, que todos juntos estuvimos buscando soluciones y al parecer el problema excede a la implementación y habrá que revisar aspectos de la tabla de la base de datos (la cual ya probamos borrar y hacer nuevamente). Para el viernes planeo tener solucionado este tema, y terminar el publicar favor, que ya tengo encaminado".  
 
 **-Ignacio Soloaga:** "Terminé la historia de visualizar favor en detalle, y me falta implementar la paginación en el 'listar favores', ayer intenté ayudar a Julián a solucionar el problema de la query en el registrarse y no logramos encontrar una solución. Hoy nos juntamos y corregimos aspecto de los documentos, y seguimos intentado solucionar el problema que mencioné anteriormente, además recopilé información sobre el progreso de cada uno. Planeamos para el viernes tener una muestra funcional integrada correctamente".
+
+## Daily meeting 26 de Mayo
+Nos reunimos y probamos todo lo desarrollado hasta el momento.
+**Santiago Tettamanti:** "Terminé de implementar el Iniciar Sesión y falta insertar la compra en el 'Comprar Créditos'.Tuve problemas con el UPDATE en php en la historia de créditos. El miércoles todo terminado".
+
+**Julián Pasquale:** "Terminé el registrarse y del publicar favor sólo falta redireccionar al detalle e imprimir  bien las cosas. El cerrar sesión esta terminado. No tuve problemas, para el miércoles todo terminado".
+
+**Ignacio Soloaga:** "Me falta no mostrar los vencidos del Listar Favores, y el detalle ya está terminado, falta mostrar la categoría y la localidad. Mostrar bien las preguntas y cargar algunas en la base de datos. No tuve problemas. El miércoles todo terminado."
+
+## Daily meeting 29 de Mayo
+**Santiago Tettamanti:** "El comprar creditos está terminado".
+
+**Julián Pasquale:** "Ya anda bien el registrarse y solo falta solucionar una condición del Publicar Favor".
+
+**Ignacio Soloaga:** "Ya terminé el listar y el detalle, agregue algunas preguntas a la base de datos".
+
